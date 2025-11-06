@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Formas de Pagamento — Minha Loja</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; max-width: 700px; margin: auto; }
+    h1 { margin-bottom: 10px; }
+    .method { border: 1px solid #ccc; padding: 10px; margin-bottom: 10px; border-radius: 8px; }
+    label { display:block; margin-top:8px; }
+    input, textarea { width:100%; padding:8px; margin-top:4px; }
+    button { padding:10px 15px; margin-top:10px; cursor:pointer; }
+  </style>
+  <script src="payment-page.js"></script>
+</head>
+<body>
+<h1>Editar Formas de Pagamento</h1>
+<div id="methods"></div>
+<button onclick="addMethod()">Adicionar forma de pagamento</button>
+<button onclick="saveMethods()">Salvar Tudo</button>
+</body>
+</html>
